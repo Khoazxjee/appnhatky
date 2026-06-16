@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "Khoanew Journal Camera",
+    "slug": "khoanew-journal-camera",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#f7f3ea"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Ung dung can camera de chup anh nhat ky.",
+        "NSMicrophoneUsageDescription": "Ung dung co the can microphone khi quay/chup bang camera.",
+        "NSPhotoLibraryAddUsageDescription": "Ung dung can quyen luu anh vao thu vien anh."
+      }
+    },
+    "android": {
+      "package": "com.khoanew.journalcamera",
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "expo-camera",
+      "expo-document-picker",
+      "expo-dev-client",
+      "expo-media-library",
+      "expo-sqlite"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "8793f8c5-1788-4faa-9404-f36e852c8890"
+      }
+    }
+  }
+}
